@@ -62,3 +62,4 @@ Turn off automatic reload on external change from day one. It sounds convenient 
 Frhed Portable 1 is distributed as a portable build of the Frhed hex editor. Frhed is an open source project; Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with the original authors.
 
 <!-- m:738e6e111b -->
+
